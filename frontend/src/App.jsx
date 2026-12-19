@@ -14,6 +14,8 @@ import AddProduct from "./admin/AddProduct";
 import EditProduct from "./admin/EditProduct";
 import CheckoutAddress from "./pages/CheckoutAddress";
 import OrderSuccess from "./pages/OrderSuccess";
+import TrackOrder from "./pages/TrackOrder";
+
 // এখানে আপনার অ্যাডমিন ইমেইলটি লিখুন
 const ADMIN_EMAIL = "rabbilh865@gmail.com";
 
@@ -51,6 +53,8 @@ const router = createBrowserRouter([
       { path: "/my-orders", element: <MyOrders /> },
       { path: "/checkout-address", element: <CheckoutAddress /> },
       { path: "/order-success/:orderId", element: <OrderSuccess /> },
+      { path: "/track-order", element: <TrackOrder /> },
+    
       // Admin Routes
       { path: "/admin", element: <AdminRoute><AdminDashboard /></AdminRoute> },
       { path: "/admin/products", element: <AdminRoute><AdminDashboard /></AdminRoute> },
