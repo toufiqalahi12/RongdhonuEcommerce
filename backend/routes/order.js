@@ -7,7 +7,7 @@ import {
   deleteOrder
 } from '../controllers/orderController.js';
 import { verifyToken, isAdmin } from '../middleware/authMiddleware.js';
-import Order from '../models/order.js';
+import Order from '../';
 
 const router = express.Router();
 

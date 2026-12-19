@@ -1,6 +1,6 @@
-import Order from '../models/Order.js';
-import Cart from '../models/Cart.js';
+import Order from '../models/order.js';
 import Product from '../models/product.js';
+import Cart from '../models/Cart.js';
 
 // ১. নতুন অর্ডার প্লেস করা (Over-selling প্রোটেকশনসহ)
 export const placeOrder = async (req, res) => {
