@@ -19,11 +19,14 @@ const app = express();
 
 app.use(helmet());
 app.use(compression());
-
 app.use(cors({
-  origin: ['http://localhost:5173', process.env.FRONTEND_URL],
+  origin: (origin, callback) => callback(null, true),
   credentials: true
 }));
+// app.use(cors({
+//   origin: ['http://localhost:5173', process.env.FRONTEND_URL],
+//   credentials: true
+// }));
 
 const limiter = rateLimit({
   windowMs: 15 * 60 * 1000,
