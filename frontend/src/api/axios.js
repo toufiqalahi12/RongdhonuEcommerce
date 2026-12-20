@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_URL || 'https://onrender.com',
+    baseURL: import.meta.env.VITE_API_URL || 'https://rongdhonuecommerce.onrender.com',
 });
 
 // প্রতিটি API রিকোয়েস্টের সাথে অটোমেটিক JWT Token যুক্ত করার ইন্টারসেপ্টর
